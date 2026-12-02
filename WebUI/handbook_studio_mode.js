@@ -323,10 +323,10 @@
 
     function close() {
         if (state.running) {
-            toast('Stop the running step before leaving Handbook Studio.', 'info');
+            toast('Stop the running step before leaving Data Source Handbook Studio.', 'info');
             return;
         }
-        if (state.dirty && !confirm('Close Handbook Studio with unsaved changes?')) return;
+        if (state.dirty && !confirm('Close Data Source Handbook Studio with unsaved changes?')) return;
         const workspace = byId('handbook-studio-workspace');
         if (workspace) workspace.hidden = true;
         document.body.classList.remove('exp2-open');
@@ -4006,7 +4006,7 @@ ${esc(draft)}</textarea>
         const searchable = state.sessionList.length > SESSION_SEARCH_MIN;
         return `<div class="exp2-page">
             <section class="exp2-page-heading">
-                <div><h3>Handbook Studio sessions</h3><p>Continue a saved session or start a new one.</p></div>
+                <div><h3>Data Source Handbook Studio sessions</h3><p>Continue a saved session or start a new one.</p></div>
                 <button class="exp2-btn primary" onclick="HandbookStudioMode.newSession()">+ New session</button>
             </section>
             ${searchable ? `<div class="hbs-session-search">
@@ -4062,7 +4062,7 @@ ${esc(draft)}</textarea>
     function sessionCardsMarkup() {
         const total = state.sessionList.length;
         if (!total) {
-            return '<div class="exp2-empty"><strong>No saved sessions</strong><p>Create your first Handbook Studio session.</p></div>';
+            return '<div class="exp2-empty"><strong>No saved sessions</strong><p>Create your first Data Source Handbook Studio session.</p></div>';
         }
         const shown = visibleSessions();
         if (!shown.length) {

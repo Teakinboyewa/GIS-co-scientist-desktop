@@ -1349,7 +1349,7 @@ US Census boundaries (nation, state, county, tract, block group, metro); US Cens
 
 Adding data sources
 - The Data Sources tab/panel lists My Sources and Shared Sources. "+ Add data source" takes a name, a brief description (scope, area, time period), a handbook of technical notes (endpoints, parameters, {KEY_NAME} placeholders for credentials) and an optional Python code example, or import a .toml handbook. Sources can be submitted for sharing; an admin reviews them.
-- Handbook Studio (header) generates and tests a handbook for a new source from its name and/or documentation URL, researching it with web search. It works with a GIBD key or an OpenAI key.
+- Data Source Handbook Studio (header) generates and tests a handbook for a new source from its name and/or documentation URL, researching it with web search. It works with a GIBD key or an OpenAI key.
 
 Workspace
 - Left sidebar: New chat, saved conversations (tied to your API key), and the Data Sources tab.

@@ -28,7 +28,7 @@
             </div>
             <div class="header-buttons">
                 <button class="header-menu-item handbook-nav-btn" id="handbook-studio-nav-btn" type="button"
-                        onclick="HandbookStudioMode.open()">Handbook Studio</button>
+                        onclick="HandbookStudioMode.open()">Data Source Handbook Studio</button>
                 <button class="header-menu-item handbook-nav-btn" id="handbook-nav-btn" type="button"
                         onclick="HandbookGenerator.open()">Handbook Generator</button>
                 <button class="header-menu-item config-toggle-btn" onclick="toggleConfigDropdown()">Settings</button>
@@ -898,7 +898,7 @@
                 <button class="handbook-secondary-btn experiment2-launch" type="button"
                         onclick="Experiment2Mode.open()">Experiment 2</button>
                 <button class="handbook-secondary-btn handbook-studio-launch" type="button"
-                        onclick="HandbookStudioMode.open()">Handbook Studio</button>
+                        onclick="HandbookStudioMode.open()">Data Source Handbook Studio</button>
                 <button class="handbook-secondary-btn" type="button" id="handbook-versions-btn"
                         onclick="HandbookGenerator.showVersions()" disabled
                         title="Version history of the current handbook (v0 docs-only draft, then each verified/refined revision)">Versions</button>
@@ -1003,7 +1003,7 @@
                         aria-label="Return to Handbook Generator">&larr;</button>
                 <div>
                     <div class="exp2-eyebrow">HANDBOOK GENERATOR</div>
-                    <h2 id="handbook-studio-title">Handbook Studio</h2>
+                    <h2 id="handbook-studio-title">Data Source Handbook Studio</h2>
                     <p id="handbook-studio-subtitle">Generate one handbook, review it, then test it</p>
                 </div>
             </div>
@@ -1015,10 +1015,10 @@
                 <button type="button" class="exp2-btn secondary hbs-owner-only" id="handbook-studio-duplicate" onclick="HandbookStudioMode.duplicateCurrent()" title="Copy this session to reuse its handbook for a different retrieval task, without regenerating it" hidden>Duplicate</button>
                 <button type="button" class="exp2-btn secondary hbs-owner-only" onclick="HandbookStudioMode.openSessionPicker()">Sessions</button>
                 <button type="button" class="exp2-btn primary hbs-owner-only" onclick="HandbookStudioMode.save()">Save</button>
-                <button type="button" class="exp2-close" onclick="HandbookStudioMode.close()" aria-label="Close Handbook Studio">&times;</button>
+                <button type="button" class="exp2-close" onclick="HandbookStudioMode.close()" aria-label="Close Data Source Handbook Studio">&times;</button>
             </div>
         </header>
-        <nav class="exp2-tabs" aria-label="Handbook Studio sections">
+        <nav class="exp2-tabs" aria-label="Data Source Handbook Studio sections">
             <button class="active" data-hbs-tab="setup" onclick="HandbookStudioMode.switchTab('setup')">
                 <span>1</span><strong>Setup</strong><small>Source &amp; retrieval task</small>
             </button>
